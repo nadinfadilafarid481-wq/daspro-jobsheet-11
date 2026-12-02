@@ -23,4 +23,7 @@ public class BankSampah26 {
         }
         return total;
     }
+    static double hitungSaldo(double berat, double hargaPerKg) {
+        return berat * hargaPerKg;
+    }
 }
