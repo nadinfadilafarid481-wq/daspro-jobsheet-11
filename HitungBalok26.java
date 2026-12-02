@@ -27,7 +27,7 @@ public class HitungBalok26 {
 
         L = hitungLuas(p, L);
         System.out.println("Luas persegi panjang adalah " + L);
-        vol = hitungVolume(t, L, vol);
+        vol = hitungVolume(t, p, l);
         System.out.println("Volume balok adalah " + vol);
 
         input.close();
