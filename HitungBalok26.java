@@ -11,7 +11,9 @@ public class HitungBalok26 {
         int volume = hitungLuas(a, b) * tinggi;
         return volume;
     }
-    
+    static int hitungLuasPermukaanBalok(int p, int l, int t) {
+        return 2 * (hitungLuas(p, l) + hitungLuas(p, t) + hitungLuas(l, t));
+    }
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
         int p, l, t, L, vol;
@@ -25,7 +27,7 @@ public class HitungBalok26 {
         System.out.println("Masukkan tinggi:");
         t = input.nextInt();
 
-        L = hitungLuas(p, L);
+        L = hitungLuas(p, l);
         System.out.println("Luas persegi panjang adalah " + L);
         vol = hitungVolume(t, p, l);
         System.out.println("Volume balok adalah " + vol);
