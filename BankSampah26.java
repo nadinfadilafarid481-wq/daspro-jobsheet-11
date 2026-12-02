@@ -35,4 +35,22 @@ public class BankSampah26 {
         }
         return indeksTerbesar;
     }
+    public static void main(String[] args) {
+        System.out.print("Jumlah nasabah (N): ");
+        int n = sc.nextInt();
+        double[] setoran = inputSetoran(n);
+
+        tampilSetoran(setoran);
+
+        System.out.println("\nTotal setoran: " + totalSetoran(setoran) + " kg");
+
+        System.out.println("\n--- Saldo Tiap Nasabah (Rp3.000/kg) ---");
+        for (int i = 0; i < n; i++) {
+            double saldo = hitungSaldo(setoran[i], 3000);
+            System.out.println("Nasabah ke-" + (i + 1) + ": Rp " + saldo);
+        }
+
+        int indeks = nasabahTerbanyak(setoran);
+        System.out.println("\nSetoran terbesar: nasabah ke-" + (indeks + 1)+ " (indeks " + indeks + ") sebanyak " + setoran[indeks] + " kg");
+    }
 }
