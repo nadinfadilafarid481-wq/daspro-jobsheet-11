@@ -47,6 +47,25 @@ public class Kafe26 {
             lagi =sc.nextLine();
         } while (lagi.equalsIgnoreCase("y"));
         System.out.println("total keseluruhan: Rp" + totalKeseluruhan);
+    }
+    public static void hitungDiskon(int total, String kodePromo, boolean isMember) {
+        int persen = 0;
+        
+        if (kodePromo.equals("DISKON50")) {
+            persen = 50;
+        } else if (kodePromo.equals("DISKON30")) {
+            persen = 30;
+        } else {
+            System.out.println("Kode promo invalid");
+        }
+        if (isMember) {
+            persen += 10; 
+        }
+        int diskon = total * persen / 100;   
+        int totalBayar = total - diskon;
 
+        System.out.println("Total       : Rp " + total);
+        System.out.println("Diskon      : Rp " + diskon);
+        System.out.println("Total bayar : Rp " + totalBayar);
     }
 }
