@@ -16,4 +16,11 @@ public class BankSampah26 {
             System.out.println("Nasabah ke-" + (i + 1) + ": " + setoran[i] + " kg");
         }
     }
+    static double totalSetoran(double[] setoran) {
+        double total = 0;
+        for (double berat : setoran) {
+            total += berat;
+        }
+        return total;
+    }
 }
